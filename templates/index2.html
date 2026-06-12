@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Analayzer </title>
+</head>
+<body>
+    <h1>Welcome to text analyzer! Enter your text below </h1>
+
+    <form action='/analyze' method="get">
+    <textarea name="text" style="width: 655px; height: 61px;"></textarea>
+    <br>
+    <input type="checkbox" name="removepunc">Remove Punctation <br>
+    <input type="checkbox" name="upper">Upper<br>
+    <input type="checkbox" name="newline">Remove Newline <br>
+   <br><button type="submit">Analyze</button>
+
+    </form>
+
+</body>
+</html>
